@@ -1,0 +1,60 @@
+---
+layout: default
+title: AppExchange
+permalink: /appexchange/
+---
+{% assign listings = site.data.appexchange %}
+<section class="page-section">
+  <div class="page-inner">
+    <div class="page-header">
+      <div class="hero-tag">AppExchange · {{ listings | size }} {% if listings.size == 1 %}listing{% else %}listings{% endif %}</div>
+      <h1 class="page-title">Apps I've published<br>for Salesforce admins.</h1>
+      <p class="appx-intro">Small, focused tools for problems I kept running into on real implementations. Free to install.</p>
+    </div>
+
+    <div class="appx-list">
+      {% for app in listings %}
+      <article class="appx-card">
+        <div class="appx-main">
+          <div class="appx-head">
+            <div class="appx-icon"><i class="ti {{ app.icon | default: 'ti-apps' }}" aria-hidden="true"></i></div>
+            <div>
+              <h2 class="appx-name">{{ app.name }}</h2>
+              <p class="appx-tagline">{{ app.tagline }}</p>
+            </div>
+          </div>
+
+          <p class="appx-overview">{{ app.overview }}</p>
+
+          {% if app.features %}
+          <div class="appx-features">
+            {% for f in app.features %}
+            <div class="appx-feature">
+              <i class="ti {{ f.icon }}" aria-hidden="true"></i>
+              <h3>{{ f.title }}</h3>
+              <p>{{ f.text }}</p>
+            </div>
+            {% endfor %}
+          </div>
+          {% endif %}
+        </div>
+
+        <aside class="appx-side">
+          <div class="appx-price">{{ app.price }}</div>
+          <div class="appx-badges">
+            {% for b in app.badges %}<span>{{ b }}</span>{% endfor %}
+          </div>
+          <dl class="appx-specs">
+            <dt>Works with</dt><dd>{{ app.compatible | join: ', ' }}</dd>
+            <dt>Editions</dt><dd>{{ app.editions | join: ', ' }}</dd>
+            <dt>Categories</dt><dd>{{ app.categories | join: ', ' }}</dd>
+          </dl>
+          <a href="{{ app.url }}" class="appx-cta" target="_blank" rel="noopener">
+            View on AppExchange <i class="ti ti-arrow-up-right" aria-hidden="true"></i>
+          </a>
+        </aside>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
