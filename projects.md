@@ -20,8 +20,8 @@ title: Projects
         <div class="project-stack">
           <span>Salesforce</span><span>Apex</span><span>LWC</span>
         </div>
-        <a href="{{ site.author.appexchange }}" class="project-link" target="_blank" rel="noopener">
-          View on AppExchange <i class="ti ti-external-link"></i>
+        <a href="{{ site.author.appexchange }}" class="project-link">
+          See my AppExchange apps <i class="ti ti-arrow-right"></i>
         </a>
       </div>
 

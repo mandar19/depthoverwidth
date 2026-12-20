@@ -1,0 +1,25 @@
+# AppExchange listings shown on /appexchange.
+# Add a new entry to list another app; newest first.
+- name: Custom Metadata Type Manager
+  url: https://appexchange.salesforce.com/appxListingDetail?listingId=f25f88ec-41cd-4c02-8af1-c504b9981d57
+  icon: ti-table-import          # Tabler icon name, used until a logo is added
+  tagline: Easily import, export, and deploy Custom Metadata Type records via CSV.
+  overview: >-
+    A Lightning app that lets admins bulk export (retrieve) and import (deploy)
+    Custom Metadata Type (__mdt) records using CSV files, without needing
+    Change Sets, an IDE, or the Metadata API directly.
+  features:
+    - title: Export to CSV
+      icon: ti-file-export
+      text: Retrieve Custom Metadata Type records into a CSV you can review, edit, or version.
+    - title: Import from CSV
+      icon: ti-file-import
+      text: Deploy records back in bulk from a CSV file, saving time at scale.
+    - title: No extra tooling
+      icon: ti-tool
+      text: No Change Sets, IDE, or direct Metadata API work required.
+  price: Free
+  badges: [Lightning Ready, Managed Package, No Limits]
+  categories: [Productivity, IT & Administration]
+  compatible: [Sales Cloud, Service Cloud, Order Management]
+  editions: [Enterprise, Unlimited, Developer]
